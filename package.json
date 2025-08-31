@@ -1,0 +1,14 @@
+{
+  "name": "google-token-gen",
+  "version": "1.0.0",
+  "description": "Token generation with Google API",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Ivan Battimiello",
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "^110.0.0"
+  }
+}

@@ -1,0 +1,1 @@
+OPENSSLDIR=/usr/lib/ssl;OPENSSL_CONF=/dev/null node gen-creds.js
